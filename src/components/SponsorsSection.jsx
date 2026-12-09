@@ -7,6 +7,7 @@ import scrimbaLogo from '../../assets/sponsors/scrimba.png';
 import codecombatLogo from '../../assets/sponsors/codecombat.png';
 import realPythonLogo from '../../assets/sponsors/real-python.png';
 import interviewCakeLogo from '../../assets/sponsors/interview-cake.png';
+import bookpeopleLogo from '../../assets/sponsors/bookpeople.png';
 
 // People show a photo (or their initials) with a short bio and an optional website; organizations show a logo and name.
 // { kind: 'company', name: 'Acme', logo: acmeLogo, href: 'https://acme.com' }
@@ -72,6 +73,12 @@ const sponsors = [
     name: 'Interview Cake',
     logo: interviewCakeLogo,
     href: 'https://www.interviewcake.com/'
+  },
+  {
+    kind: 'company',
+    name: 'BookPeople',
+    logo: bookpeopleLogo,
+    href: 'https://bookpeople.com/'
   }
 ];
 
